@@ -1,40 +1,34 @@
 # Hi, I'm Veerendra Hari 👋
 
-I shape cloud-native systems and AI agent workflows end to end, from the first design decision to production, across APIs, mobile, local LLMs, observability and infrastructure as code.
+Software Architect · Designing cloud-native systems and AI agent workflows across APIs, mobile, local LLMs, observability, and infrastructure as code.
 
-## About me
+## About Me
 
-I've spent about 11 years building software, mostly for large enterprises. I enjoy taking a fuzzy problem, finding a simple and secure shape for it, and turning that into something other teams can reuse.
+I build software mostly for large enterprises. My focus is taking a fuzzy problem, finding a simple and secure shape for it, and turning that into standards and reusable patterns other teams can adopt without solving the same problem twice. I also enjoy helping other engineers grow.
 
-These days I work on agentic AI for workplace IT: Copilot Studio agents, RAG over enterprise content and the APIs behind them. Before that I spent several years on high-traffic messaging and API platforms on AWS and Azure, which taught me a lot about scale, resilience and keeping systems observable.
+Today I architect agentic AI for workplace IT—Copilot Studio agents, enterprise RAG, and the APIs behind them. Previously, I spent several years on high-traffic messaging and API platforms on AWS and Azure, which shaped how I design for scale, resilience, and production observability.
 
-I like writing down standards and reusable patterns so teams don't have to solve the same problem twice, and I enjoy helping other engineers grow. Outside work, I build open-source tools, mostly around local LLMs and developer workflows.
+## How I Architect Systems
 
-## What I focus on
+- **Agentic AI & Retrieval:** Designing orchestration, tool calling, structured outputs, and tenant-scoped RAG—balancing enterprise cloud platforms with local-first LLM execution.
+- **Cloud-Native & Event-Driven Scale:** Building resilient microservices, serverless workloads, asynchronous messaging, and OpenAPI-governed API lifecycles across AWS and Azure.
+- **Zero-Trust & Delivery Guardrails:** Embedding identity, secrets governance, automated quality gates, and infrastructure as code directly into the developer workflow.
+- **Observability by Default:** Standardizing structured telemetry and dashboards from the start so distributed systems stay debuggable in production.
 
-- **Agentic AI and RAG**: orchestration, tool calling, structured outputs, local LLMs
-- **Cloud-native and event-driven systems**: microservices, serverless, messaging and streaming
-- **APIs at scale**: OpenAPI contracts, API management and lifecycle governance
-- **Identity and security**: zero-trust integration, secrets and access governance
-- **Observability and delivery**: monitoring, dashboards, CI/CD and infrastructure as code
+## Open-Source Lab
 
-## Featured projects
+Outside work, I apply these same architectural patterns in [**Shiva-Vashi**](https://github.com/shiva-vashi), an open-source lab for local-first AI pipelines, unified observability, and cross-platform apps.
 
-Most of my open-source work lives in **[Shiva-Vashi](https://github.com/shiva-vashi)**.
-
-| Project | Stack |
+| Project | What it does |
 |---|---|
-| [Software-Building-Agent](https://github.com/shiva-vashi/Software-Building-Agent) | GitHub Copilot, Claude Code |
-| [Trinetra](https://github.com/shiva-vashi/Trinetra) | Python |
-| [Metrics-Nest](https://github.com/shiva-vashi/Metrics-Nest) | Python |
-| [LifePathIQ](https://github.com/shiva-vashi/LifePathIQ) | C#, .NET 10 |
-| [Prana-App](https://github.com/shiva-vashi/Prana-App) | Kotlin Multiplatform |
-| [Pdf-Extractor](https://github.com/shiva-vashi/Pdf-Extractor) | Python, Ollama |
-| [Phonetic-Validator](https://github.com/shiva-vashi/Phonetic-Validator) | Python, Ollama |
-| [shared-workflows](https://github.com/shiva-vashi/shared-workflows) | GitHub Actions |
-| [python-repo-template](https://github.com/shiva-vashi/python-repo-template) | Python |
+| [Trinetra](https://github.com/shiva-vashi/Trinetra) | RAG ingestion and retrieval over PostgreSQL, Qdrant and Neo4j with tenant-scoped queries |
+| [Metrics-Nest](https://github.com/shiva-vashi/Metrics-Nest) | One Elasticsearch and Kibana stack that collects ECS logs from every app, with per-app dashboards |
+| [Software-Building-Agent](https://github.com/shiva-vashi/Software-Building-Agent) | Custom agent for GitHub Copilot and Claude Code that builds features through five agent teams with sign-off gates |
+| [Prana-App](https://github.com/shiva-vashi/Prana-App) | Japa (mantra) counter for Android and iOS, built with Kotlin and Compose Multiplatform |
 
-## Tech I use
+To see how the projects connect, check out the [**system flowchart on Shiva-Vashi**](https://github.com/shiva-vashi#how-they-fit-together).
+
+## Tech I Use
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
