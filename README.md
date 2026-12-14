@@ -24,6 +24,7 @@ Most of my open-source work lives in **[Shiva-Vashi](https://github.com/shiva-va
 
 | Project | Stack |
 |---|---|
+| [Software-Building-Agent](https://github.com/shiva-vashi/Software-Building-Agent) | GitHub Copilot, Claude Code |
 | [Trinetra](https://github.com/shiva-vashi/Trinetra) | Python |
 | [Metrics-Nest](https://github.com/shiva-vashi/Metrics-Nest) | Python |
 | [LifePathIQ](https://github.com/shiva-vashi/LifePathIQ) | C#, .NET 10 |
