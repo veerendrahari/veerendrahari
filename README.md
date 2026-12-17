@@ -17,13 +17,31 @@ Today I architect agentic AI for workplace IT—Copilot Studio agents, enterpris
 
 ## Open-Source Lab
 
-Outside work, I apply these same architectural patterns in [**Shiva-Vashi**](https://github.com/shiva-vashi), an open-source lab for local-first AI pipelines, unified observability, and cross-platform apps.
+Outside work, I apply these same architectural patterns in [**Shiva-Vashi**](https://github.com/shiva-vashi), an open-source lab where Sanskrit texts, local AI and everyday life meet: local-first AI pipelines, unified observability, shared delivery tooling, and cross-platform apps.
+
+**AI and data**
 
 | Project | What it does |
 |---|---|
 | [Trinetra](https://github.com/shiva-vashi/Trinetra) | RAG ingestion and retrieval over PostgreSQL, Qdrant and Neo4j with tenant-scoped queries |
+| [Pdf-Extractor](https://github.com/shiva-vashi/Pdf-Extractor) | Extracts PDF books to per-page JSON, scoring several extractors with an optional local LLM chooser |
+| [Phonetic-Validator](https://github.com/shiva-vashi/Phonetic-Validator) | Turns Sanskrit words into English respellings so TTS voices say them right, checked against dictionaries and a local LLM |
 | [Metrics-Nest](https://github.com/shiva-vashi/Metrics-Nest) | One Elasticsearch and Kibana stack that collects ECS logs from every app, with per-app dashboards |
+
+**Building software**
+
+| Project | What it does |
+|---|---|
+| [ActionHub](https://github.com/shiva-vashi/Project-ActionHub) | Self-hosted task portal that runs every onboarded repo's command-line tasks through one queue, with a web UI, console and API |
 | [Software-Building-Agent](https://github.com/shiva-vashi/Software-Building-Agent) | Custom agent for GitHub Copilot and Claude Code that builds features through five agent teams with sign-off gates |
+| [python-repo-template](https://github.com/shiva-vashi/python-repo-template) | Template for Python 3.14 apps with layered config, tracking-ID logging, a queued task runner and full CI |
+| [shared-workflows](https://github.com/shiva-vashi/shared-workflows) | Reusable GitHub Actions workflows that every Shiva-Vashi repo calls for CI |
+
+**Apps**
+
+| Project | What it does |
+|---|---|
+| [LifePathIQ](https://github.com/shiva-vashi/LifePathIQ) | Finance and wellness web app on ASP.NET Core and Azure Container Apps: calculators, a portfolio analyser and the Bhagavad Gita with comments |
 | [Prana-App](https://github.com/shiva-vashi/Prana-App) | Japa (mantra) counter for Android and iOS, built with Kotlin and Compose Multiplatform |
 
 To see how the projects connect, check out the [**system flowchart on Shiva-Vashi**](https://github.com/shiva-vashi#how-they-fit-together).
